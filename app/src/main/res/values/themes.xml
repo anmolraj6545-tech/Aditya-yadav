@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.JungleEscape" parent="android:Theme.DeviceDefault.NoActionBar">
+        <item name="android:windowBackground">@color/jungle_obsidian</item>
+    </style>
+</resources>

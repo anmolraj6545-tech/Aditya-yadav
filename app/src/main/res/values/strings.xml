@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Jungle Escape</string>
+    <string name="cd_game_logo">Jungle Escape Temple Emblem</string>
+    <string name="cd_hero_background">Ancient jungle temple bridge artwork</string>
+    <string name="cd_play_button">Start Run</string>
+    <string name="cd_pause_button">Pause Game</string>
+    <string name="cd_settings_button">Open Settings</string>
+    <string name="cd_sound_toggle">Toggle Sound Effects</string>
+    <string name="cd_music_toggle">Toggle Background Music</string>
+    <string name="cd_back_button">Navigate Back</string>
+    <string name="loading_title">Entering the Lost Canopy</string>
+    <string name="loading_tip_swipe">Swipe Left or Right to switch temple lanes</string>
+    <string name="loading_tip_jump">Swipe Up to leap over fire traps and broken bridges</string>
+    <string name="loading_tip_slide">Swipe Down to slide beneath carved stone arches</string>
+    <string name="menu_play">RUN NOW</string>
+    <string name="menu_characters">EXPLORERS</string>
+    <string name="menu_shop">TEMPLE SHOP</string>
+    <string name="menu_achievements">RELICS</string>
+    <string name="menu_daily">DAILY GIFT</string>
+    <string name="hud_score">SCORE</string>
+    <string name="hud_distance">DIST</string>
+    <string name="hud_coins">COINS</string>
+    <string name="hud_swipe_hint">SWIPE: LEFT / RIGHT • UP JUMP • DOWN SLIDE</string>
+    <string name="pause_title">RUN PAUSED</string>
+    <string name="pause_resume">RESUME</string>
+    <string name="pause_restart">RESTART</string>
+    <string name="pause_main_menu">MAIN MENU</string>
+    <string name="game_over_title">TEMPLE CLAIMED YOU</string>
+    <string name="game_over_new_best">NEW HIGH SCORE!</string>
+    <string name="game_over_restart">RUN AGAIN</string>
+    <string name="game_over_menu">MAIN MENU</string>
+</resources>

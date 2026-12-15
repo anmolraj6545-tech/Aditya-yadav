@@ -1,0 +1,8 @@
+{
+  "name": "Alpha1233",
+  "description": "3D endless runner adventure through ancient jungle temples, suspended bridges, and glowing waterfalls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
